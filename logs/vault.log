@@ -1,0 +1,149 @@
+2026-12-28 21:36:05,860 | INFO | Vault initialized: vault_storage\vault.key
+2026-12-28 21:36:37,673 | INFO | Key backup created: vault_storage\backups\vault_key_backup.json
+2026-12-28 21:37:07,509 | ERROR | Vault operation failed
+Traceback (most recent call last):
+  File "C:\Users\ay644\OneDrive\Music\Desktop\Cryptographic-Encryption-Vault\vault.py", line 190, in load_master_key
+    master_key = AESGCM(wrapping_key).decrypt(
+        bytes.fromhex(metadata["nonce"]),
+        bytes.fromhex(metadata["wrapped_key"]),
+        b"Cryptographic-Encryption-Vault-v1"
+    )
+cryptography.exceptions.InvalidTag
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\ay644\OneDrive\Music\Desktop\Cryptographic-Encryption-Vault\vault.py", line 546, in main
+    encrypt_directory(
+    ~~~~~~~~~~~~~~~~~^
+        args.source,
+        ^^^^^^^^^^^^
+        args.destination,
+        ^^^^^^^^^^^^^^^^^
+        args.key
+        ^^^^^^^^
+    )
+    ^
+  File "C:\Users\ay644\OneDrive\Music\Desktop\Cryptographic-Encryption-Vault\vault.py", line 414, in encrypt_directory
+    master_key = load_master_key(key_file)
+  File "C:\Users\ay644\OneDrive\Music\Desktop\Cryptographic-Encryption-Vault\vault.py", line 196, in load_master_key
+    raise ValueError("Incorrect passphrase or damaged key file.")
+ValueError: Incorrect passphrase or damaged key file.
+2026-12-28 21:37:30,611 | ERROR | Vault operation failed
+Traceback (most recent call last):
+  File "C:\Users\ay644\OneDrive\Music\Desktop\Cryptographic-Encryption-Vault\vault.py", line 190, in load_master_key
+    master_key = AESGCM(wrapping_key).decrypt(
+        bytes.fromhex(metadata["nonce"]),
+        bytes.fromhex(metadata["wrapped_key"]),
+        b"Cryptographic-Encryption-Vault-v1"
+    )
+cryptography.exceptions.InvalidTag
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\ay644\OneDrive\Music\Desktop\Cryptographic-Encryption-Vault\vault.py", line 546, in main
+    encrypt_directory(
+    ~~~~~~~~~~~~~~~~~^
+        args.source,
+        ^^^^^^^^^^^^
+        args.destination,
+        ^^^^^^^^^^^^^^^^^
+        args.key
+        ^^^^^^^^
+    )
+    ^
+  File "C:\Users\ay644\OneDrive\Music\Desktop\Cryptographic-Encryption-Vault\vault.py", line 414, in encrypt_directory
+    master_key = load_master_key(key_file)
+  File "C:\Users\ay644\OneDrive\Music\Desktop\Cryptographic-Encryption-Vault\vault.py", line 196, in load_master_key
+    raise ValueError("Incorrect passphrase or damaged key file.")
+ValueError: Incorrect passphrase or damaged key file.
+2026-12-28 21:39:16,272 | INFO | Vault initialized: vault_storage\vault.key
+2026-12-28 21:39:25,994 | INFO | Key backup created: vault_storage\backups\vault_key_backup.json
+2026-12-28 21:39:44,566 | ERROR | Vault operation failed
+Traceback (most recent call last):
+  File "C:\Users\ay644\OneDrive\Music\Desktop\Cryptographic-Encryption-Vault\vault.py", line 190, in load_master_key
+    master_key = AESGCM(wrapping_key).decrypt(
+        bytes.fromhex(metadata["nonce"]),
+        bytes.fromhex(metadata["wrapped_key"]),
+        b"Cryptographic-Encryption-Vault-v1"
+    )
+cryptography.exceptions.InvalidTag
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\ay644\OneDrive\Music\Desktop\Cryptographic-Encryption-Vault\vault.py", line 546, in main
+    encrypt_directory(
+    ~~~~~~~~~~~~~~~~~^
+        args.source,
+        ^^^^^^^^^^^^
+        args.destination,
+        ^^^^^^^^^^^^^^^^^
+        args.key
+        ^^^^^^^^
+    )
+    ^
+  File "C:\Users\ay644\OneDrive\Music\Desktop\Cryptographic-Encryption-Vault\vault.py", line 414, in encrypt_directory
+    master_key = load_master_key(key_file)
+  File "C:\Users\ay644\OneDrive\Music\Desktop\Cryptographic-Encryption-Vault\vault.py", line 196, in load_master_key
+    raise ValueError("Incorrect passphrase or damaged key file.")
+ValueError: Incorrect passphrase or damaged key file.
+2026-12-28 21:39:57,691 | INFO | Encrypted: C:\Users\ay644\OneDrive\Music\Desktop\Cryptographic-Encryption-Vault\data\original\company.txt
+2026-12-28 21:39:57,706 | INFO | Encrypted: C:\Users\ay644\OneDrive\Music\Desktop\Cryptographic-Encryption-Vault\data\original\employee.txt
+2026-12-28 21:39:57,724 | INFO | Encrypted: C:\Users\ay644\OneDrive\Music\Desktop\Cryptographic-Encryption-Vault\data\original\reports\annual_report.txt
+2026-12-28 21:40:28,397 | ERROR | Vault operation failed
+Traceback (most recent call last):
+  File "C:\Users\ay644\OneDrive\Music\Desktop\Cryptographic-Encryption-Vault\vault.py", line 190, in load_master_key
+    master_key = AESGCM(wrapping_key).decrypt(
+        bytes.fromhex(metadata["nonce"]),
+        bytes.fromhex(metadata["wrapped_key"]),
+        b"Cryptographic-Encryption-Vault-v1"
+    )
+cryptography.exceptions.InvalidTag
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\ay644\OneDrive\Music\Desktop\Cryptographic-Encryption-Vault\vault.py", line 553, in main
+    decrypt_directory(
+    ~~~~~~~~~~~~~~~~~^
+        args.source,
+        ^^^^^^^^^^^^
+        args.destination,
+        ^^^^^^^^^^^^^^^^^
+        args.key
+        ^^^^^^^^
+    )
+    ^
+  File "C:\Users\ay644\OneDrive\Music\Desktop\Cryptographic-Encryption-Vault\vault.py", line 464, in decrypt_directory
+    master_key = load_master_key(key_file)
+  File "C:\Users\ay644\OneDrive\Music\Desktop\Cryptographic-Encryption-Vault\vault.py", line 196, in load_master_key
+    raise ValueError("Incorrect passphrase or damaged key file.")
+ValueError: Incorrect passphrase or damaged key file.
+2026-12-28 21:40:41,287 | ERROR | Vault operation failed
+Traceback (most recent call last):
+  File "C:\Users\ay644\OneDrive\Music\Desktop\Cryptographic-Encryption-Vault\vault.py", line 553, in main
+    decrypt_directory(
+    ~~~~~~~~~~~~~~~~~^
+        args.source,
+        ^^^^^^^^^^^^
+        args.destination,
+        ^^^^^^^^^^^^^^^^^
+        args.key
+        ^^^^^^^^
+    )
+    ^
+  File "C:\Users\ay644\OneDrive\Music\Desktop\Cryptographic-Encryption-Vault\vault.py", line 464, in decrypt_directory
+    master_key = load_master_key(key_file)
+  File "C:\Users\ay644\OneDrive\Music\Desktop\Cryptographic-Encryption-Vault\vault.py", line 184, in load_master_key
+    wrapping_key = derive_key(
+        passphrase,
+        bytes.fromhex(metadata["salt"])
+    )
+  File "C:\Users\ay644\OneDrive\Music\Desktop\Cryptographic-Encryption-Vault\vault.py", line 61, in derive_key
+    raise ValueError("Passphrase must contain at least 12 characters.")
+ValueError: Passphrase must contain at least 12 characters.
+2026-12-28 21:41:19,919 | INFO | Decrypted and verified: C:\Users\ay644\OneDrive\Music\Desktop\Cryptographic-Encryption-Vault\vault_storage\encrypted\company.txt
+2026-12-28 21:41:19,945 | INFO | Decrypted and verified: C:\Users\ay644\OneDrive\Music\Desktop\Cryptographic-Encryption-Vault\vault_storage\encrypted\employee.txt
+2026-12-28 21:41:19,967 | INFO | Decrypted and verified: C:\Users\ay644\OneDrive\Music\Desktop\Cryptographic-Encryption-Vault\vault_storage\encrypted\reports\annual_report.txt

@@ -1,0 +1,8 @@
+EMPLOYEE RECORD
+
+Employee ID: EMP001
+Name: Rahul Sharma
+Department: Software Development
+Designation: Web Developer
+
+This file is used for encryption testing.

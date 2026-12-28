@@ -1,0 +1,11 @@
+{
+    "version": 1,
+    "kdf": "scrypt",
+    "scrypt_n": 32768,
+    "scrypt_r": 8,
+    "scrypt_p": 1,
+    "cipher": "AES-256-GCM",
+    "salt": "9b461eee40ac93f437d3659e32f9cd36",
+    "nonce": "cee46d2f1d23012eb7d5860a",
+    "wrapped_key": "503d6b55ce600b8c4da0a69d8f22e299b26c39b12922ee53f26c4b1c92599f7bfaf8f2476af3ee778175ffcc3a331dd2"
+}

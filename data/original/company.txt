@@ -1,0 +1,7 @@
+COMPANY CONFIDENTIAL INFORMATION
+
+Company Name: Workora Technologies
+Department: Information Technology
+
+This document contains confidential company information.
+It must be protected using AES-256-GCM encryption.
